@@ -12,6 +12,7 @@ Tools that I use:
 - Machine Learning
 - Time Series Forecasting
 - TensorFlow
+- RAG
 - Data Visualization
 - Statistical Analysis
 
